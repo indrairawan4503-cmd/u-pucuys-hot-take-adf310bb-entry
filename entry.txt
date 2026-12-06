@@ -1,0 +1,1 @@
+Code review is theatre now: AI coding agents write pull-request diffs faster than any human can read them, so clicking Approve is a reflex, not a judgement, and every merge is a leap of faith.
